@@ -2,6 +2,8 @@
 
 A Breakout-style game built with Java AWT. The player controls a paddle at the bottom of the screen and launches a ball to destroy bricks.
 
+This game was developed as part of a homework assignment for the OOP2 course at the School of Electrical Engineering, University of Belgrade.
+
 ## Project Structure
 
 | Class | Description |
