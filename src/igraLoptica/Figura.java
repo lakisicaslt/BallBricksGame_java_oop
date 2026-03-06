@@ -40,6 +40,7 @@ public abstract class Figura {
       
     }
 
-	
+	public double getX() { return x; }
+	public double getY() { return y; }
 
 }
