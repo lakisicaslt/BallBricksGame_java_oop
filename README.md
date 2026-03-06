@@ -2,6 +2,8 @@
 
 A Breakout-style brick breaker game built with Java AWT / Graphics2D. Features a dark space-themed background, gradient-rendered game objects, 3D beveled bricks, ball trail effects, score tracking, and a lives system.
 
+This game was developed as part of a homework assignment for the OOP2 course at the School of Electrical Engineering, University of Belgrade.
+
 ## Project Structure
 
 | Class | Description |
